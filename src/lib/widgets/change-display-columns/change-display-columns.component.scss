@@ -1,0 +1,25 @@
+:host ::ng-deep .p-picklist {
+  padding-top: 32px;
+  .p-listbox-list-container, .p-listbox-list, .p-listbox-empty-message{
+    min-height: 30rem !important;
+  }
+
+  .p-listbox-list-container{
+    position: relative;
+  }
+
+  .p-listbox-header {
+    position: absolute;
+    top: 56px;
+
+    width: 41%;
+    padding: 0;
+
+    border: none;
+    text-align: start;
+    font-weight: 600;
+    font-size: 1.125rem;
+    text-align: center;
+    opacity: 0.8;
+  }
+}
